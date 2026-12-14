@@ -1,0 +1,13 @@
+Best Epoch: 26
+Val Acc: 0.9749
+Macro-F1: 0.9128
+Free_air Recall: None
+
+              precision    recall  f1-score   support
+
+      normal     0.9856    0.9871    0.9864      1322
+ obstruction     0.8468    0.8319    0.8393       113
+
+    accuracy                         0.9749      1435
+   macro avg     0.9162    0.9095    0.9128      1435
+weighted avg     0.9747    0.9749    0.9748      1435

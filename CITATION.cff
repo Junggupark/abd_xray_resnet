@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or the released weights, please cite the accompanying paper (under review) and this repository."
+title: "abd_xray_resnet: pose-aware ResNet-50 classifiers for bowel obstruction and pneumoperitoneum on abdominal radiographs"
+version: 1.0.0
+date-released: 2026-12-14
+repository-code: https://github.com/Junggupark/abd_xray_resnet
+license: MIT
+authors:
+  - family-names: Yu
+    given-names: Jesang
+    orcid: https://orcid.org/0000-0002-0469-2660
+  - family-names: Ko
+    given-names: Taek Yong
+    orcid: https://orcid.org/0000-0002-0096-0664
+  - family-names: Park
+    given-names: Junggu
+    orcid: https://orcid.org/0000-0002-1229-5745
+  - family-names: Jo
+    given-names: Jihoon
+    orcid: https://orcid.org/0000-0002-7238-0482
+  - family-names: Kang
+    given-names: Su Hwan
+    orcid: https://orcid.org/0000-0001-7044-9311

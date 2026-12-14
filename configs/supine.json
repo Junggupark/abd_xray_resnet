@@ -1,0 +1,19 @@
+{
+  "manifest": "manifests/stage2_supine.csv",
+  "out_dir": "runs",
+  "arch": "resnet50",
+  "image_size": 512,
+  "epochs": 60,
+  "batch_size": 16,
+  "lr": 0.0001,
+  "patience": 15,
+  "workers": 0,
+  "tag": "supine",
+  "class_names": [
+    "normal",
+    "obstruction"
+  ],
+  "selection": "macro_f1",
+  "released_weights": "weights/resnet50_supine_v4.pth",
+  "trained": "2026-06-06"
+}

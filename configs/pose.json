@@ -1,0 +1,19 @@
+{
+  "manifest": "manifests/stage1_view.csv",
+  "out_dir": "runs",
+  "arch": "resnet50",
+  "image_size": 512,
+  "epochs": 40,
+  "batch_size": 16,
+  "lr": 0.0001,
+  "patience": 10,
+  "workers": 4,
+  "tag": "pose",
+  "class_names": [
+    "erect",
+    "supine"
+  ],
+  "selection": "macro_f1",
+  "released_weights": "weights/resnet50_pose_v4.pth",
+  "trained": "2026-06-06"
+}

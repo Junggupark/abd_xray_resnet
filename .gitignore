@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+weights/*.pth
+runs/
+*.csv
+!results/**/*.csv

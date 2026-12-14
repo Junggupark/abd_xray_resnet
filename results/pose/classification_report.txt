@@ -1,0 +1,13 @@
+Best Epoch: 15
+Val Acc: 0.9980
+Macro-F1: 0.9980
+Free_air Recall: None
+
+              precision    recall  f1-score   support
+
+       erect     1.0000    0.9961    0.9980      1519
+      supine     0.9958    1.0000    0.9979      1435
+
+    accuracy                         0.9980      2954
+   macro avg     0.9979    0.9980    0.9980      2954
+weighted avg     0.9980    0.9980    0.9980      2954
