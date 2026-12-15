@@ -8,6 +8,9 @@ Pipeline (identical for DICOM and for 16-bit PNG exports of the raw pixel data):
   4. resize to 512 x 512 with LANCZOS resampling
 The network then receives the 512 x 512 grayscale image replicated to 3 channels and
 normalised with ImageNet statistics (see abdxr.model.build_transforms).
+
+Feed original-resolution pixel data: an intermediate downsampling step (e.g. to 1024 px) before this
+pipeline changes predictions noticeably (see README, "Use the original-resolution pixel data").
 """
 from pathlib import Path
 import numpy as np

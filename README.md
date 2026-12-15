@@ -36,6 +36,13 @@ Input: DICOM files or 16-bit PNG/TIFF exports of the stored pixel values. The pr
 (`abdxr/preprocess.py`) is the one used for training and all evaluations: clip to 0–4095, scale to 8 bit, invert if the
 mean pixel value is ≥127 so that air is dark, resize to 512×512 (LANCZOS), replicate to 3 channels, ImageNet normalisation.
 
+**Use the original-resolution pixel data.** Feed the DICOM, or a lossless export of the full stored pixel matrix
+(for example 3028×3028 at 12 bit), directly to the pipeline so that the single LANCZOS resize to 512×512 is the only
+resampling step. Images that were first downsampled to an intermediate size (for example 1024×1024) and then
+resized again give different predictions: in an internal check on 120 images, 26 changed their obstruction probability
+by more than 0.05 (maximum 0.59) after an intermediate 1024-pixel step, whereas original-resolution inputs reproduced
+the recorded probabilities to four decimals. Lossy formats (JPEG, 8-bit window-levelled screenshots) are not supported.
+
 Output columns: `file, pose_pred, p_erect, p_supine, model, pred_label, p_free_air, p_normal, p_obstruction`
 (`p_free_air` is empty for supine images because the supine model has no pneumoperitoneum class).
 
